@@ -1,0 +1,20 @@
+{
+  "name": "meconvida",
+  "displayName": "MeConvida",
+  "version": "1.0.0",
+  "description": "Encontre eventos, participe e acompanhe os eventos que você organiza no MeConvida.",
+  "author": {
+    "name": "MeConvida",
+    "email": "support@meconvida.app",
+    "url": "https://meconvida.app"
+  },
+  "homepage": "https://meconvida.app",
+  "repository": "https://github.com/oHervis/meconvida-claude-plugin",
+  "license": "MIT",
+  "keywords": ["eventos", "esportes", "comunidade", "agenda", "pelada", "vôlei"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://meconvida.app/assistentes-de-ia",
+  "supportUrl": "https://meconvida.app/support",
+  "privacyPolicyUrl": "https://meconvida.app/privacy",
+  "termsOfServiceUrl": "https://meconvida.app/terms"
+}
