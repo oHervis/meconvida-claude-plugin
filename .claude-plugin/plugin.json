@@ -1,7 +1,7 @@
 {
   "name": "meconvida",
   "displayName": "MeConvida",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Encontre eventos e professores, participe, peça aula experimental e acompanhe os eventos que você organiza no MeConvida.",
   "author": {
     "name": "MeConvida",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/oHervis/meconvida-claude-plugin",
   "license": "MIT",
   "keywords": ["eventos", "esportes", "comunidade", "agenda", "pelada", "vôlei", "professores", "aulas"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://meconvida.app/assistentes-de-ia",
   "supportUrl": "https://meconvida.app/support",
   "privacyPolicyUrl": "https://meconvida.app/privacy",
